@@ -1,0 +1,1 @@
+Esta va a ser la primera web que desarrollo dentro del curso The Odin Project. Es para plasmar mis conocimientos de lo que vine hasta acá aprendiendo sobre desarrollo web, más especificamente html. Es una web básica de recetas
